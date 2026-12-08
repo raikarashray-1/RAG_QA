@@ -22,6 +22,8 @@ def handle_error(error_source: str):
         st.error("We've temporarily reached our processing capacity. Please check back soon.")
     else:
         st.error("Something went wrong on our end. Please try again later.")
+    if raw_text:
+        st.caption(f"Details: {str(error_source)}")
 
 
 # --- Sidebar: Purpose & Controls ---
